@@ -207,7 +207,7 @@ execute if entity @s[tag=AzrSarielWings] unless entity @s[scores={Health=..0},ta
 execute if entity @s[tag=AzrSarielWings] unless entity @s[scores={Health=..0},tag=!AzrSarielEnding] if score @s rng18 matches 0 if score @s rng2 matches 5 if score @s rng1 matches 11..16 at @s rotated ~ 0 positioned ^ ^1.35 ^-0.35 rotated ~90 -10 run function skyblock:azr/assets/mobs/skill/boss6_sariel/wings
 
 # 退场对白：触发当刻 → 3秒后第二句 → 再过3秒死亡，交给原事件进入第二阶段。
-execute if entity @s[tag=AzrSarielEnding] if score @s rng20 matches 1 run tellraw @a[tag=azrShowDialog] [{text:"沙利叶：",color:"#c7eeb9",bold:1b},{bold:false,text:"\n“只可惜，你的敌人并非只有我。”",color:"white"}]
+execute if entity @s[tag=AzrSarielEnding] if score @s rng20 matches 1 run tellraw @a[tag=azrShowDialog] [{text:"沙利叶：",color:"#c7eeb9",bold:1b},{bold:false,text:"\n“只可惜，如同百千逝者一般，你将在生死的天平下被我审判。”",color:"white"}]
 execute if entity @s[tag=AzrSarielEnding] if score @s rng20 matches 61 run tellraw @a[tag=azrShowDialog] [{text:"沙利叶：",color:"#c7eeb9",bold:1b},{bold:false,text:"\n“困死于生灵的局限性吧，人类的亡魂。”",color:"white"}]
 execute if entity @s[tag=AzrSarielEnding] if score @s rng20 matches 51 run effect give @a[tag=azrShowDialog] nausea 8 0 true
 execute if entity @s[tag=AzrSarielEnding] if score @s rng20 matches 91 run effect give @a[tag=azrShowDialog] darkness 8 0 true

@@ -61,6 +61,8 @@ execute if score @s rng1 matches 1003.. if score @s rng5 matches 0 positioned -7
 execute if score @s rng1 matches 1003.. if score @s rng5 matches 0 positioned -79551 16 7 unless entity @n[type=magma_cube,tag=AzrSarielDarkOrb_4,distance=..100] run setblock ~ 23 ~ minecraft:soul_lantern[hanging=true]
 execute if score @s rng1 matches 1003.. if score @s rng5 matches 0 positioned -79551 16 7 unless entity @n[type=magma_cube,tag=AzrSarielDarkOrb_4,distance=..100] run scoreboard players set @s rng5 1
 
+execute if score @s rng1 matches 1003 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold: false,text:"\n“可恶，居然动用权能强行将我杀死……”",color:"white"}]
+
 # 先推进已开始的对话计时；首次开地板这一轮固定记作0，避免提前0.25秒。
 execute if entity @s[tag=AzrSarielPhase2Cleared] if score @s rng9 matches 0..262 run scoreboard players add @s rng9 1
 # 四个黑球全部死亡后只开地板一次，并清理未爆炸的暗影与尖刺预警。
