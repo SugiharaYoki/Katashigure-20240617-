@@ -2,6 +2,9 @@
 
 scoreboard players add @s rng1 1
 
+# 最终 Boss 使用一命规则，直接跳转与正常剧情入口保持一致。
+tag @a[tag=azrPlayer,tag=!azr_OneLifeOnly] add azr_OneLifeOnly
+
 execute if score @s rng1 matches 2 run scoreboard players set @a[tag=azrPlayer,scores={Azr_skillPoints=..65}] Azr_skillPoints 66
 execute if score @s rng1 matches 2 run fill -79596 163 -20 -79597 163 -20 oak_wood
 execute if score @s rng1 matches 2 run fill -79598 163 -21 -79594 163 -24 minecraft:iron_trapdoor[half=top] replace air
