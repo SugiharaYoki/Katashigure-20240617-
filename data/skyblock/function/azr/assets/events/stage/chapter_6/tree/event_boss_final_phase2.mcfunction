@@ -61,6 +61,8 @@ execute if score @s rng1 matches 1003.. if score @s rng5 matches 0 positioned -7
 execute if score @s rng1 matches 1003.. if score @s rng5 matches 0 positioned -79551 16 7 unless entity @n[type=magma_cube,tag=AzrSarielDarkOrb_4,distance=..100] run setblock ~ 23 ~ minecraft:soul_lantern[hanging=true]
 execute if score @s rng1 matches 1003.. if score @s rng5 matches 0 positioned -79551 16 7 unless entity @n[type=magma_cube,tag=AzrSarielDarkOrb_4,distance=..100] run scoreboard players set @s rng5 1
 
+execute if score @s rng1 matches 1003 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold: false,text:"\n“可恶，居然动用权能强行将我杀死……”",color:"white"}]
+
 # 先推进已开始的对话计时；首次开地板这一轮固定记作0，避免提前0.25秒。
 execute if entity @s[tag=AzrSarielPhase2Cleared] if score @s rng9 matches 0..262 run scoreboard players add @s rng9 1
 # 四个黑球全部死亡后只开地板一次，并清理未爆炸的暗影与尖刺预警。
@@ -84,7 +86,7 @@ execute if score @s rng6 matches ..1 if score @s rng7 matches 2.. run tellraw @a
 execute if score @s rng6 matches ..2 if score @s rng7 matches 3.. run tellraw @a[tag=azrShowDialog] [{text:"佛卡洛：",color:"#5fd7ff",bold:1b},{bold: false,text:"\n“曾经养大你的父母？”",color:"white"}]
 execute if score @s rng6 matches ..3 if score @s rng7 matches 4.. run tellraw @a[tag=azrShowDialog] [{text:"佛卡洛：",color:"#5fd7ff",bold:1b},{bold: false,text:"\n“你有没有想到过：神庭的挑战一直存在。在你之前，有其他人参与过挑战。”",color:"white"}]
 execute if score @s rng1 matches 1003.. run scoreboard players operation @s rng6 = @s rng7
-execute if score @s rng7 matches 1 if score @s rng8 matches 0 run tellraw @a[tag=azrShowDialog] [{text:"佛卡洛：",color:"#5fd7ff",bold:1b},{bold: false,text:"\n“这时候，我应该已经死了。足够幸运，我能讲我的话语藏在水中。”",color:"white"}]
+execute if score @s rng7 matches 1 if score @s rng8 matches 0 run tellraw @a[tag=azrShowDialog] [{text:"佛卡洛：",color:"#5fd7ff",bold:1b},{bold: false,text:"\n“这时候，我应该已经死了。足够幸运，我能将我的话语藏存于水中。”",color:"white"}]
 execute if score @s rng7 matches 2 if score @s rng8 matches 0 run tellraw @a[tag=azrShowDialog] [{text:"佛卡洛：",color:"#5fd7ff",bold:1b},{bold: false,text:"\n“过早地聊这些，可能会影响你的决心。但现在，已经没问题了。”",color:"white"}]
 execute if score @s rng7 matches 3 if score @s rng8 matches 0 run tellraw @a[tag=azrShowDialog] [{text:"佛卡洛：",color:"#5fd7ff",bold:1b},{bold: false,text:"\n“不……这次我要聊的，是你的亲生父母。”",color:"white"}]
 execute if score @s rng7 matches 4 if score @s rng8 matches 0 run tellraw @a[tag=azrShowDialog] [{text:"佛卡洛：",color:"#5fd7ff",bold:1b},{bold: false,text:"\n“这也包括你的亲生父母。”",color:"white"}]

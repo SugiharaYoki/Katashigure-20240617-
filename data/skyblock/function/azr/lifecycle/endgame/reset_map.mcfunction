@@ -1123,6 +1123,20 @@ execute unless block -79839 4 106 minecraft:iron_block run fill -79841 1 54 -798
 execute unless block -79839 4 106 minecraft:iron_block run fill -79841 1 106 -79839 4 106 minecraft:iron_block
 execute unless block -79800 -10 79 air run fill -79800 -10 79 -79798 -7 81 air
 
+#蓄水池通向图书馆
+setblock -79711 -1 111 waxed_oxidized_copper_chest[facing=west]{Inventory:[]}
+item replace block -79711 -1 111 container.12 with iron_ingot 1
+item replace block -79711 -1 111 container.14 with slime_ball 1
+
+setblock -79775 6 142 waxed_oxidized_copper_chest[facing=west]{Inventory:[]}
+item replace block -79775 6 142 container.12 with flint 1
+item replace block -79775 6 142 container.14 with gunpowder 1
+
+
+
+
+
+
 #after_boss5
 setblock -79816 16 125 waxed_oxidized_copper_chest[facing=west]{Inventory:[]}
 item replace block -79816 16 125 container.11 with golden_apple 1
@@ -1188,10 +1202,8 @@ execute unless block -79872 179 2 air run fill -79902 179 32 -79842 179 -28 air
 
 kill @e[type=!player,tag=!protected_entity,x=-80000,y=100,z=0,distance=0..1500]
 
-tellraw @a[tag=!Gaming] {text:"死亡总是在不经意间，悄然而至，摧毁一切美梦。",color: "green"}
-tellraw @a[tag=!Gaming] {text:"你曾过着幸福祥和的生活，“意外身亡”本不是属于你的结局。",color: "green"}
-tellraw @a[tag=!Gaming] {text:"但你仍有权利做出另一选择：通过生命树花园的挑战，重获生命。",color: "green"}
-tellraw @a[tag=!Gaming] [{text:"『亚兹列尔的中庭花园』",color: "light_purple",bold:1b},{text:" 神庭正召唤着命中之你……",color: "green",bold: false}]
+tellraw @a[tag=!Gaming,tag=!AZS_BoSShop26] [{text:"死亡总是在不经意间，悄然而至，摧毁一切美梦。\n你曾过着幸福祥和的生活，“意外身亡”本不是属于你的结局。\n但你仍有权利做出另一选择：通过生命树花园的挑战，重获生命。",color: "green"},{text:"\n『亚兹列尔的中庭花园』",color: "light_purple",bold:1b},{text:" 神庭正召唤着命中之你……",color: "green",bold: false}]
+tellraw @a[tag=!Gaming,tag=AZS_BoSShop26] [{text:"没有人生来是为了无意义的死。\n你过着幸福祥和的生活，而你决意为众生延续这份平凡。\n生命树花园的挑战告一段落，神明的任性不再继续。",color: "green"},{text:"\n『亚兹列尔的中庭花园』",color: "light_purple",bold:1b},{text:" 这段过去，是你曾在此世寻找“自己”的证明",color: "green",bold: false}]
 
 
 scoreboard players set stage_main_thread AzrTimerStack 0
@@ -1204,5 +1216,6 @@ execute positioned -79776 104 -2081 run kill @e[distance=..50,type=item]
 execute positioned -79776 104 -2081 run kill @e[distance=..50,type=marker]
 
 #______________________________________________________________#
-function skyblock:azr/lifecycle/endgame/forceload_close
+# 延迟重置最晚在 9 tick 执行，完成后再卸载。
+schedule function skyblock:azr/lifecycle/endgame/forceload_close 20t replace
 #______________________________________________________________#

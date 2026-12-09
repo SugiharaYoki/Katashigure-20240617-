@@ -2,6 +2,9 @@
 
 scoreboard players add @s rng1 1
 
+# 最终 Boss 使用一命规则，直接跳转与正常剧情入口保持一致。
+tag @a[tag=azrPlayer,tag=!azr_OneLifeOnly] add azr_OneLifeOnly
+
 execute if score @s rng1 matches 2 run scoreboard players set @a[tag=azrPlayer,scores={Azr_skillPoints=..65}] Azr_skillPoints 66
 execute if score @s rng1 matches 2 run fill -79596 163 -20 -79597 163 -20 oak_wood
 execute if score @s rng1 matches 2 run fill -79598 163 -21 -79594 163 -24 minecraft:iron_trapdoor[half=top] replace air
@@ -39,7 +42,7 @@ execute if score @s rng1 matches 120 run tellraw @a[tag=azrShowDialog] [{text:"�
 execute if score @s rng1 matches 134 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold:false,text:"\n“……”",color:"white"}]
 execute if score @s rng1 matches 140 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold:false,text:"\n“或许如此。或许我在杀死你之后，就能够为所有的生灵带去幸福。”",color:"white"}]
 execute if score @s rng1 matches 156 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold:false,text:"\n“但我接受不了，你居然说我曾为这世上的生者带去了幸运？”",color:"white"}]
-execute if score @s rng1 matches 172 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold:false,text:"\n“我觉得我那可憎、陷于虚缈的父母因我获得了幸运。”",color:"white"}]
+execute if score @s rng1 matches 172 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold:false,text:"\n“我不觉得我那可憎、陷于虚缈的父母因我获得了幸运。”",color:"white"}]
 execute if score @s rng1 matches 186 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold:false,text:"\n“我自私自利、受贪婪所困的老师也必然是不幸的。”",color:"white"}]
 execute if score @s rng1 matches 199 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold:false,text:"\n“欺凌我、被愤怒所操纵的那些混蛋，我更是希望他们终身与不幸为伴。”",color:"white"}]
 execute if score @s rng1 matches 213 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold:false,text:"\n“……况且，为了我变得如此悲伤的罗温，他又幸运在哪里？”",color:"white"}]
