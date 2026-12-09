@@ -30,9 +30,6 @@ execute if items entity @s container.* *[custom_data={sea_doc28:true}] run funct
 execute if items entity @s container.* *[custom_data={sea_doc29:true}] run function skyblock:sea/p/document_macro {doc:29}
 execute if items entity @s container.* *[custom_data={sea_doc30:true}] run function skyblock:sea/p/document_macro {doc:30}
 execute if items entity @s container.* *[custom_data={sea_doc31:true}] run function skyblock:sea/p/document_macro {doc:31}
-execute if items entity @s container.* *[custom_data={sea_doc32:true}] run function skyblock:sea/p/document_macro {doc:32}
-execute if items entity @s container.* *[custom_data={sea_doc33:true}] run function skyblock:sea/p/document_macro {doc:33}
-execute if items entity @s container.* *[custom_data={sea_doc34:true}] run function skyblock:sea/p/document_macro {doc:34}
 
 execute if items entity @s container.* *[custom_data={sea_doc01b:true}] run function skyblock:sea/p/document_macro {doc:b1}
 execute if items entity @s container.* *[custom_data={sea_doc02b:true}] run function skyblock:sea/p/document_macro {doc:b2}
@@ -40,9 +37,6 @@ execute if items entity @s container.* *[custom_data={sea_doc03b:true}] run func
 execute if items entity @s container.* *[custom_data={sea_doc04b:true}] run function skyblock:sea/p/document_macro {doc:b4}
 execute if items entity @s container.* *[custom_data={sea_doc05b:true}] run function skyblock:sea/p/document_macro {doc:b5}
 execute if items entity @s container.* *[custom_data={sea_doc06b:true}] run function skyblock:sea/p/document_macro {doc:b6}
-execute if items entity @s container.* *[custom_data={sea_doc07b:true}] run function skyblock:sea/p/document_macro {doc:b7}
-execute if items entity @s container.* *[custom_data={sea_doc08b:true}] run function skyblock:sea/p/document_macro {doc:b8}
-execute if items entity @s container.* *[custom_data={sea_doc09b:true}] run function skyblock:sea/p/document_macro {doc:b9}
 execute if items entity @s container.* *[custom_data={sea_doc10b:true}] run function skyblock:sea/p/document_macro {doc:b10}
 execute if items entity @s container.* *[custom_data={sea_doc11b:true}] run function skyblock:sea/p/document_macro {doc:b11}
 execute if items entity @s container.* *[custom_data={sea_doc12b:true}] run function skyblock:sea/p/document_macro {doc:b12}
@@ -51,16 +45,11 @@ execute if items entity @s container.* *[custom_data={sea_doc14b:true}] run func
 execute if items entity @s container.* *[custom_data={sea_doc15b:true}] run function skyblock:sea/p/document_macro {doc:b15}
 execute if items entity @s container.* *[custom_data={sea_doc16b:true}] run function skyblock:sea/p/document_macro {doc:b16}
 execute if items entity @s container.* *[custom_data={sea_doc17b:true}] run function skyblock:sea/p/document_macro {doc:b17}
-execute if items entity @s container.* *[custom_data={sea_doc18b:true}] run function skyblock:sea/p/document_macro {doc:b18}
 execute if items entity @s container.* *[custom_data={sea_doc19b:true}] run function skyblock:sea/p/document_macro {doc:b19}
 execute if items entity @s container.* *[custom_data={sea_doc20b:true}] run function skyblock:sea/p/document_macro {doc:b20}
 execute if items entity @s container.* *[custom_data={sea_doc21b:true}] run function skyblock:sea/p/document_macro {doc:b21}
 execute if items entity @s container.* *[custom_data={sea_doc22b:true}] run function skyblock:sea/p/document_macro {doc:b22}
 execute if items entity @s container.* *[custom_data={sea_doc23b:true}] run function skyblock:sea/p/document_macro {doc:b23}
-execute if items entity @s container.* *[custom_data={sea_doc24b:true}] run function skyblock:sea/p/document_macro {doc:b24}
-execute if items entity @s container.* *[custom_data={sea_doc25b:true}] run function skyblock:sea/p/document_macro {doc:b25}
-execute if items entity @s container.* *[custom_data={sea_doc26b:true}] run function skyblock:sea/p/document_macro {doc:b26}
-execute if items entity @s container.* *[custom_data={sea_doc27b:true}] run function skyblock:sea/p/document_macro {doc:b27}
 
 execute if items entity @s container.* *[custom_data={sea_docg01:true}] run function skyblock:sea/p/document_macro {doc:"g1"}
 execute if items entity @s container.* *[custom_data={sea_docg02:true}] run function skyblock:sea/p/document_macro {doc:"g2"}
@@ -101,17 +90,6 @@ execute if items entity @s container.* *[custom_data={sea_docg36:true}] run func
 execute if items entity @s container.* *[custom_data={sea_docg37:true}] run function skyblock:sea/p/document_macro {doc:"g37"}
 execute if items entity @s container.* *[custom_data={sea_docg38:true}] run function skyblock:sea/p/document_macro {doc:"g38"}
 execute if items entity @s container.* *[custom_data={sea_docg39:true}] run function skyblock:sea/p/document_macro {doc:"g39"}
-execute if items entity @s container.* *[custom_data={sea_docg40:true}] run function skyblock:sea/p/document_macro {doc:"g40"}
-execute if items entity @s container.* *[custom_data={sea_docg41:true}] run function skyblock:sea/p/document_macro {doc:"g41"}
-execute if items entity @s container.* *[custom_data={sea_docg42:true}] run function skyblock:sea/p/document_macro {doc:"g42"}
-execute if items entity @s container.* *[custom_data={sea_docg43:true}] run function skyblock:sea/p/document_macro {doc:"g43"}
-execute if items entity @s container.* *[custom_data={sea_docg44:true}] run function skyblock:sea/p/document_macro {doc:"g44"}
-execute if items entity @s container.* *[custom_data={sea_docg45:true}] run function skyblock:sea/p/document_macro {doc:"g45"}
-execute if items entity @s container.* *[custom_data={sea_docg46:true}] run function skyblock:sea/p/document_macro {doc:"g46"}
-execute if items entity @s container.* *[custom_data={sea_docg47:true}] run function skyblock:sea/p/document_macro {doc:"g47"}
-execute if items entity @s container.* *[custom_data={sea_docg48:true}] run function skyblock:sea/p/document_macro {doc:"g48"}
-execute if items entity @s container.* *[custom_data={sea_docg49:true}] run function skyblock:sea/p/document_macro {doc:"g49"}
-execute if items entity @s container.* *[custom_data={sea_docg50:true}] run function skyblock:sea/p/document_macro {doc:"g50"}
 
 
 

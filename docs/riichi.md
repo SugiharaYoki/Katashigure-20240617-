@@ -1,6 +1,6 @@
 # 立直麻将
 
-目标版本：原版 Java 1.21.11，无需插件或资源包。入口隐藏，不接入多功能菜单、赌场接待员或快捷操作。
+目标版本：Minecraft Java 26.4，无需插件或资源包。入口隐藏，不接入多功能菜单、赌场接待员或快捷操作。
 
 更新数据包后执行 `/reload`。普通玩家使用：
 
@@ -54,6 +54,6 @@ python3 -B tools/validate_riichi.py \
   --output /path/to/isolated-test-pack/data/riichi_test/function
 ```
 
-如果已安装 `mahjong` Python 包，可以省略 `--oracle-path`。在隔离的 1.21.11 测试服 `/reload` 后，先执行 `function riichi_test:reset`，再分别执行生成的 `manifest.json` 中的每个函数。检查 `#validation_failed mj` 为 0、`riichi_test:results failures` 为空。测试会改写内部工作区和 99 号测试房间，**只可在隔离测试服运行**，不应合并到生产数据包。
+如果已安装 `mahjong` Python 包，可以省略 `--oracle-path`。在隔离的 26.4 测试服 `/reload` 后，先执行 `function riichi_test:reset`，再分别执行生成的 `manifest.json` 中的每个函数。检查 `#validation_failed mj` 为 0、`riichi_test:results failures` 为空。测试会改写内部工作区和 99 号测试房间，**只可在隔离测试服运行**，不应合并到生产数据包。
 
 本次在原版 1.21.11 服务端通过 1,114 组测试（576 组番符／支付、400 组随机牌形、100 组独立听牌对照、38 组状态与结算场景）。四种模式共完成 29 局整场模拟，检查牌张数量和点数守恒；另验证四间房同时自动运行。普通非 OP 协议客户端验证了买入与取消、满房拦截、人机替换、私牌权限、伪造席位、过期按钮、多人响应、重载续局，以及离线退款跨重载保留和仅兑回一次。

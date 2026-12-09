@@ -9,5 +9,4 @@ execute as @s at @s[tag=ParticleBAlreadyBought] run tag @s remove ParticleBAlrea
 execute as @s at @s[tag=!ParticleBAlreadyBought,tag=!ParticleBBought,tag=ParticleBInfo,scores={Perm_PersonFSB=..999}] run tellraw @s {text:"购买失败！余额不足1000浮世币！",color:"red"}
 execute as @s at @s[tag=!ParticleBBought,tag=ParticleBInfo] run tellraw @s [{text:"如今持有FSB： ",color:"gold"},{"score":{"name":"@s","objective":"Perm_PersonFSB"}}]
 execute as @s at @s[tag=!ParticleBBought,tag=!ParticleBInfo] run tag @s add ParticleBInfo
-advancement grant @a[tag=ParticleBBought] only skyblock:street_honorhall_bought
 scoreboard players set @s MultiMenu 63

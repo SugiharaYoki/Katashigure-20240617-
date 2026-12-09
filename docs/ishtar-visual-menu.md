@@ -29,7 +29,7 @@
 
 ## 维护
 
-实现位于 `data/skyblock/function/pvp/skywar/bless/setting/visual/`，通过内联 `dialog show` 构建，无需资源包；更新后 `/reload` 生效，目标版本为 Java 1.21.11（数据包版本 `[94, 1]`）。
+实现位于 `data/skyblock/function/pvp/skywar/bless/setting/visual/`，通过内联 `dialog show` 构建，无需资源包；更新后 `/reload` 生效，目标版本为 Java 26.4（数据包版本 `[129, 0]`）。
 
 礼装效果沿用聊天版 `bless.mcfunction`，图标和一句话摘要位于 `tools/generate_ishtar_catalog.py`。修改后运行：
 

@@ -1,6 +1,6 @@
 # 德州扑克
 
-目标版本：原版 Java 1.21.11，无需资源包或服务端插件。
+目标版本：Minecraft Java 26.4，无需资源包或服务端插件。
 
 入口已隐藏，不在多功能菜单或赌场接待员中展示；只能通过 `/trigger Poker set 1` 打开大厅。支持四张独立的六人桌：人机对局（1 人＋5 个人机）、多人建房与加入、多人和人机混合对局。买入 2,000 筹码，小盲 5、大盲 10；使用赌场现有浮世币（Perm_PersonFSB），1 FSB 兑换 1 筹码。买入前确认，余额不足不入桌；离桌按剩余筹码兑回。人机使用赌场筹码。
 
@@ -24,7 +24,7 @@
 
 版式尺寸及 1.21.11 内置 `minecraft:uniform` 字体的字宽表定义在 `tools/holdem_codegen/layout.py`。座位表每行共 296 像素，正文宽 320 像素；使用普通空格和不换行空格补足实际宽度，末尾零宽字符保留行末空白。界面已验证等待、行动、结算、长名字和 32 位整数金额的对齐，并在普通玩家客户端实测完整对局、自定义加注及退款。
 
-安装或更新后执行 `/reload`，然后执行 `/trigger Poker set 1` 打开大厅，`/trigger Poker set 2` 返回自己的牌桌。普通玩家无需 OP 权限即可使用这两个命令。界面通过内联 `/dialog show` 生成，不需要注册静态对话框或重新安装资源包。最低支持本仓库目标版本 Java 1.21.11。
+安装或更新后执行 `/reload`，然后执行 `/trigger Poker set 1` 打开大厅，`/trigger Poker set 2` 返回自己的牌桌。普通玩家无需 OP 权限即可使用这两个命令。界面通过内联 `/dialog show` 生成，不需要注册静态对话框或重新安装资源包。使用数据包的 `26.4` 分支时，服务端须为 Java 26.4。
 
 在隔离的原版 1.21.11 服务端验证了 2,010 组比牌样本（独立枚举全部五张牌组合计算答案）及 250 组边池、平局余数和下注场景。复现时运行 `python3 tools/validate_holdem.py --output <测试数据包>/data/poker_test/function`，在测试服 `/reload` 后依次运行 `poker_test:reset`、`poker_test:eval_0` 至 `poker_test:eval_40`、`poker_test:engine_0` 至 `poker_test:engine_12`。检查 `#validation_failed pk` 为 0，`poker_test:results failures` 为空。引擎测试会写入临时工作区及 99 号测试桌，应只在隔离测试服运行。
 

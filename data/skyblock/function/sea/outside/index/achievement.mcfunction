@@ -63,10 +63,6 @@ scoreboard players add @s[advancements={skyblock:sea/doc/b20=true}] rng3 1
 scoreboard players add @s[advancements={skyblock:sea/doc/b21=true}] rng5 1
 scoreboard players add @s[advancements={skyblock:sea/doc/b22=true}] rng7 1
 scoreboard players add @s[advancements={skyblock:sea/doc/b23=true}] rng7 1
-scoreboard players add @s[advancements={skyblock:sea/doc/b24=true}] rng7 1
-scoreboard players add @s[advancements={skyblock:sea/doc/b25=true}] rng7 1
-scoreboard players add @s[advancements={skyblock:sea/doc/b26=true}] rng7 1
-scoreboard players add @s[advancements={skyblock:sea/doc/b27=true}] rng7 1
 
 scoreboard players add @s[advancements={skyblock:sea/doc/w1=true}] rng4 1
 scoreboard players add @s[advancements={skyblock:sea/doc/w2=true}] rng4 1
@@ -83,18 +79,6 @@ scoreboard players add @s[advancements={skyblock:sea/doc/w12=true}] rng4 1
 scoreboard players add @s[advancements={skyblock:sea/doc/w13=true}] rng4 1
 scoreboard players add @s[advancements={skyblock:sea/doc/w14=true}] rng4 1
 scoreboard players add @s[advancements={skyblock:sea/doc/w15=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w16=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w17=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w18=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w19=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w20=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w21=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w22=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w23=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w24=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w25=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w26=true}] rng4 1
-scoreboard players add @s[advancements={skyblock:sea/doc/w27=true}] rng4 1
 
 
 

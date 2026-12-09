@@ -61,7 +61,6 @@ execute if score sc TimeRemainUnsee matches 600 if score sc Map_Code matches 3 r
 execute if score sc TimeRemainUnsee matches 600 if score sc Map_Code matches 3 run execute unless entity @n[tag=sc,tag=Skyblock_NoWorldborder] run title @a[tag=PVP_see] title {text:"地图边界开始缩小",color:"yellow"}
 execute if score sc TimeRemainUnsee matches 600 if score sc Map_Code matches 3 run execute unless entity @n[tag=sc,tag=Skyblock_NoWorldborder] run title @a[tag=PVP_see] subtitle {text:"“潜入深海的探险者 至今未曾发现这是陷阱”",color:"yellow"}
 execute if score sc TimeRemainUnsee matches 600 if score sc Map_Code matches 3 run execute unless entity @n[tag=sc,tag=Skyblock_NoWorldborder] run worldborder set 12 600s
-execute if score sc TimeRemainUnsee matches 600 if score sc Map_Code matches 3 run execute unless entity @n[tag=sc,tag=Skyblock_NoWorldborder] run advancement grant @a[gamemode=!spectator] only skyblock:story_map003option1
 execute if score sc TimeRemainUnsee matches 0 if score sc Map_Code matches 3 run title @a[tag=PVP_see] times 0 50 30
 execute if score sc TimeRemainUnsee matches 0 if score sc Map_Code matches 3 run title @a[tag=PVP_see] title {text:"血腥决战已至",color:"red"}
 execute if score sc TimeRemainUnsee matches 0 if score sc Map_Code matches 3 run title @a[tag=PVP_see] subtitle {text:"“一切诱导皆为阴谋者的骗局……”",color:"red"}

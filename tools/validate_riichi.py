@@ -2,8 +2,8 @@
 """Build native-server fixtures against the independent MahjongRepository/mahjong oracle.
 
 Install the `mahjong` library, or pass --oracle-path to its checkout. Fixtures must
-run on an isolated Java 1.21.11 server. Invoke riichi_test:reset, then each fixture
-in manifest.json separately (the vanilla command budget applies to each call).
+run on an isolated Minecraft Java 26.4 server. Invoke riichi_test:reset, then each
+fixture in manifest.json separately (the vanilla command budget applies to each call).
 """
 import argparse
 import json

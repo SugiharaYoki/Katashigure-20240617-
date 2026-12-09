@@ -1,3 +1,4 @@
+# Only restore document IDs defined by this pack; one missing grant invalidates the whole macro.
 $execute if data storage sea:doc doc.$(eid).1 run advancement grant @s only skyblock:sea/doc/1
 $execute if data storage sea:doc doc.$(eid).2 run advancement grant @s only skyblock:sea/doc/2
 $execute if data storage sea:doc doc.$(eid).3 run advancement grant @s only skyblock:sea/doc/3
@@ -29,9 +30,6 @@ $execute if data storage sea:doc doc.$(eid).28 run advancement grant @s only sky
 $execute if data storage sea:doc doc.$(eid).29 run advancement grant @s only skyblock:sea/doc/29
 $execute if data storage sea:doc doc.$(eid).30 run advancement grant @s only skyblock:sea/doc/30
 $execute if data storage sea:doc doc.$(eid).31 run advancement grant @s only skyblock:sea/doc/31
-$execute if data storage sea:doc doc.$(eid).32 run advancement grant @s only skyblock:sea/doc/32
-$execute if data storage sea:doc doc.$(eid).33 run advancement grant @s only skyblock:sea/doc/33
-$execute if data storage sea:doc doc.$(eid).34 run advancement grant @s only skyblock:sea/doc/34
 
 $execute if data storage sea:doc doc.$(eid).b1 run advancement grant @s only skyblock:sea/doc/b1
 $execute if data storage sea:doc doc.$(eid).b2 run advancement grant @s only skyblock:sea/doc/b2
@@ -39,9 +37,6 @@ $execute if data storage sea:doc doc.$(eid).b3 run advancement grant @s only sky
 $execute if data storage sea:doc doc.$(eid).b4 run advancement grant @s only skyblock:sea/doc/b4
 $execute if data storage sea:doc doc.$(eid).b5 run advancement grant @s only skyblock:sea/doc/b5
 $execute if data storage sea:doc doc.$(eid).b6 run advancement grant @s only skyblock:sea/doc/b6
-$execute if data storage sea:doc doc.$(eid).b7 run advancement grant @s only skyblock:sea/doc/b7
-$execute if data storage sea:doc doc.$(eid).b8 run advancement grant @s only skyblock:sea/doc/b8
-$execute if data storage sea:doc doc.$(eid).b9 run advancement grant @s only skyblock:sea/doc/b9
 $execute if data storage sea:doc doc.$(eid).b10 run advancement grant @s only skyblock:sea/doc/b10
 $execute if data storage sea:doc doc.$(eid).b11 run advancement grant @s only skyblock:sea/doc/b11
 $execute if data storage sea:doc doc.$(eid).b12 run advancement grant @s only skyblock:sea/doc/b12
@@ -50,16 +45,11 @@ $execute if data storage sea:doc doc.$(eid).b14 run advancement grant @s only sk
 $execute if data storage sea:doc doc.$(eid).b15 run advancement grant @s only skyblock:sea/doc/b15
 $execute if data storage sea:doc doc.$(eid).b16 run advancement grant @s only skyblock:sea/doc/b16
 $execute if data storage sea:doc doc.$(eid).b17 run advancement grant @s only skyblock:sea/doc/b17
-$execute if data storage sea:doc doc.$(eid).b18 run advancement grant @s only skyblock:sea/doc/b18
 $execute if data storage sea:doc doc.$(eid).b19 run advancement grant @s only skyblock:sea/doc/b19
 $execute if data storage sea:doc doc.$(eid).b20 run advancement grant @s only skyblock:sea/doc/b20
 $execute if data storage sea:doc doc.$(eid).b21 run advancement grant @s only skyblock:sea/doc/b21
 $execute if data storage sea:doc doc.$(eid).b22 run advancement grant @s only skyblock:sea/doc/b22
 $execute if data storage sea:doc doc.$(eid).b23 run advancement grant @s only skyblock:sea/doc/b23
-$execute if data storage sea:doc doc.$(eid).b24 run advancement grant @s only skyblock:sea/doc/b24
-$execute if data storage sea:doc doc.$(eid).b25 run advancement grant @s only skyblock:sea/doc/b25
-$execute if data storage sea:doc doc.$(eid).b26 run advancement grant @s only skyblock:sea/doc/b26
-$execute if data storage sea:doc doc.$(eid).b27 run advancement grant @s only skyblock:sea/doc/b27
 
 
 $execute if data storage sea:doc doc.$(eid).w1 run advancement grant @s only skyblock:sea/doc/w1
@@ -118,14 +108,3 @@ $execute if data storage sea:doc doc.$(eid).g36 run advancement grant @s only sk
 $execute if data storage sea:doc doc.$(eid).g37 run advancement grant @s only skyblock:sea/doc/g37
 $execute if data storage sea:doc doc.$(eid).g38 run advancement grant @s only skyblock:sea/doc/g38
 $execute if data storage sea:doc doc.$(eid).g39 run advancement grant @s only skyblock:sea/doc/g39
-$execute if data storage sea:doc doc.$(eid).g40 run advancement grant @s only skyblock:sea/doc/g40
-$execute if data storage sea:doc doc.$(eid).g41 run advancement grant @s only skyblock:sea/doc/g41
-$execute if data storage sea:doc doc.$(eid).g42 run advancement grant @s only skyblock:sea/doc/g42
-$execute if data storage sea:doc doc.$(eid).g43 run advancement grant @s only skyblock:sea/doc/g43
-$execute if data storage sea:doc doc.$(eid).g44 run advancement grant @s only skyblock:sea/doc/g44
-$execute if data storage sea:doc doc.$(eid).g45 run advancement grant @s only skyblock:sea/doc/g45
-$execute if data storage sea:doc doc.$(eid).g46 run advancement grant @s only skyblock:sea/doc/g46
-$execute if data storage sea:doc doc.$(eid).g47 run advancement grant @s only skyblock:sea/doc/g47
-$execute if data storage sea:doc doc.$(eid).g48 run advancement grant @s only skyblock:sea/doc/g48
-$execute if data storage sea:doc doc.$(eid).g49 run advancement grant @s only skyblock:sea/doc/g49
-$execute if data storage sea:doc doc.$(eid).g50 run advancement grant @s only skyblock:sea/doc/g50

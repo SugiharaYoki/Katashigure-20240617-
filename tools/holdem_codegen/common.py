@@ -1,4 +1,4 @@
-"""Build vanilla Minecraft 1.21.11 functions. No Python runtime is required in-game."""
+"""Build vanilla Minecraft 26.4 functions. No Python runtime is required in-game."""
 import json
 from pathlib import Path
 
