@@ -1183,6 +1183,25 @@ setblock -79551 23 -22 air
 setblock -79580 23 -22 air
 setblock -79551 23 7 air
 
+
+#冬仓入口
+setblock -79974 46 -133 minecraft:decorated_pot{sherds:{back:"explorer_pottery_sherd",left:"explorer_pottery_sherd",right:"explorer_pottery_sherd",front:"explorer_pottery_sherd"},item:{count: 1, id:"minecraft:coal"}}
+setblock -79979 45 -125 minecraft:decorated_pot{sherds:{back:"explorer_pottery_sherd",left:"explorer_pottery_sherd",right:"explorer_pottery_sherd",front:"explorer_pottery_sherd"},item:{count: 1, id:"minecraft:coal"}}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #最终boss三阶段（61×61，四边内缩10格）
 # 清理已经生成的旧81×81场地；旧内部外圈的灰玻璃作为识别点，最后再拆地板。
 execute if block -79911 179 -37 minecraft:light_gray_stained_glass run fill -79832 179 -38 -79832 187 42 air
