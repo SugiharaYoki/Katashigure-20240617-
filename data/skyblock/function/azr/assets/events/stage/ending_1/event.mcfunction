@@ -93,6 +93,8 @@ execute if score @s rng1 matches 650 run title @a[tag=azrShowDialog] subtitle [{
 execute if score @s rng1 matches 798 as @a[tag=azrPlayer] run attribute @s minecraft:jump_strength modifier remove sea:marilyn_01
 execute if score @s rng1 matches 798 run function skyblock:azr/lifecycle/endgame/reset_map_boss4
 execute if score @s rng1 matches 798 run scoreboard players set @a[tag=azrPlayer] AzrPlayer_CurrentArea 9
+execute if score @s rng1 matches 798 run tag @a[tag=azrPlayer,tag=azr_BE1_tempLife] remove azr_OneLifeOnly
+execute if score @s rng1 matches 798 run tag @a[tag=azrPlayer,tag=azr_BE1_tempLife] remove azr_BE1_tempLife
 execute if score @s rng1 matches 798 run scoreboard players set stage Azr_system 69
 execute if score @s rng1 matches 798 run scoreboard players set stage_main_thread AzrTimerStack 0
 execute if score @s rng1 matches 798 run tp @a[tag=azrPlayer] -79759 -17 -179 facing -79760 -17 -179

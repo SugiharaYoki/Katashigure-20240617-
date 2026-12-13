@@ -288,6 +288,7 @@ tag @s remove azr_skills_arrow
 tag @s remove AZS_RespAnchorTeleport
 
 tag @s remove azr_OneLifeOnly
+tag @s remove azr_BE1_tempLife
 
 
 

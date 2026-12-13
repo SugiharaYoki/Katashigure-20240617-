@@ -2,6 +2,11 @@
 # execute store result score @s AzrSlotRecord_temp run data get entity @s SelectedItemSlot
 
 
+# 人工心脏结局：丢弃旧锚点菜单点击。离线错过结局收尾的玩家上线后也要解除临时限制。
+execute if score stage Azr_system matches 901 run scoreboard players set @s[scores={Azr_Shop=40001..49999}] Azr_Shop 0
+execute if entity @s[tag=azr_BE1_tempLife] unless score stage Azr_system matches 901 unless score stage Azr_system matches 112..190 run tag @s remove azr_OneLifeOnly
+execute if entity @s[tag=azr_BE1_tempLife] unless score stage Azr_system matches 901 run tag @s remove azr_BE1_tempLife
+
 # update spawnpoint
 #execute as @s[tag=azrUpdateSpawnPoint] at @s unless block ~ ~-0.1 ~ air if block ~ ~ ~ air if block ~ ~1 ~ air run spawnpoint @s ~ ~ ~
 #execute as @s[tag=azrUpdateSpawnPoint] at @s unless block ~ ~-0.1 ~ air if block ~ ~ ~ air if block ~ ~1 ~ air run tag @s remove azrUpdateSpawnPoint
@@ -100,7 +105,8 @@ execute if items entity @s[tag=AZS_BoSB12] container.* *[custom_data~{azr_amulet
 execute if entity @s[tag=AZS_BoSB12] if score @s Azr_skillPoints matches 20.. unless items entity @s container.* *[custom_data~{azr_amulet_multiweapon:1b}] unless items entity @s container.* *[custom_data~{azr_amulet_front_slash:1b}] if items entity @s container.* *[custom_data~{azr_amulet_light_angel_5:1b}] run function skyblock:azr/system/player/skills/amulet/front_slash_core
 
 
-execute unless score stage Azr_system matches 41..76 unless score stage Azr_system matches 101..102 if items entity @s weapon.mainhand *[custom_data~{revival_star:1b}] if entity @s[predicate=skyblock:left,predicate=skyblock:right] run function skyblock:azr/system/player/skills/amulet/revival_star_teleport
+execute unless score stage Azr_system matches 41..76 unless score stage Azr_system matches 101..102 unless score stage Azr_system matches 901 if items entity @s weapon.mainhand *[custom_data~{revival_star:1b}] if entity @s[predicate=skyblock:left,predicate=skyblock:right] run function skyblock:azr/system/player/skills/amulet/revival_star_teleport
+execute if score stage Azr_system matches 901 if score @s AzrSariel_Amulet_RevivalStar_teleport matches 1.. unless entity @s[predicate=skyblock:forward,predicate=skyblock:backward] run scoreboard players set @s AzrSariel_Amulet_RevivalStar_teleport 0
 execute if items entity @s weapon.mainhand *[custom_data~{revival_star:1b}] if entity @s[predicate=skyblock:forward,predicate=skyblock:backward] run function skyblock:azr/system/player/skills/amulet/revival_star_quitgame
 execute if items entity @s weapon.mainhand *[custom_data~{revival_star:1b}] unless entity @s[predicate=skyblock:left,predicate=skyblock:right] unless entity @s[predicate=skyblock:forward,predicate=skyblock:backward] run scoreboard players set @s AzrSariel_Amulet_RevivalStar_teleport 0
 
