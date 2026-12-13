@@ -1,28 +1,10 @@
-execute as @a[tag=OneShotGaming] at @s run tag @e[type=arrow,distance=0..3] add OneShot
-execute as @a[tag=OneShotGaming] at @s run tag @e[type=spectral_arrow,distance=0..3] add OneShot
-execute as @e[tag=OneShot] at @s if block ~ ~ ~0.18 mangrove_leaves run setblock ~ ~ ~0.18 air destroy
-execute as @e[tag=OneShot] at @s if block ~ ~ ~-0.18 mangrove_leaves run setblock ~ ~ ~-0.18 air destroy
-execute as @e[tag=OneShot] at @s if block ~0.18 ~ ~ mangrove_leaves run setblock ~0.18 ~ ~ air destroy
-execute as @e[tag=OneShot] at @s if block ~-0.18 ~ ~ mangrove_leaves run setblock ~-0.18 ~ ~ air destroy
-execute as @e[tag=OneShot] at @s if block ~ ~0.18 ~ mangrove_leaves run setblock ~ ~0.18 ~ air destroy
-execute as @e[tag=OneShot] at @s if block ~ ~-0.18 ~ mangrove_leaves run setblock ~ ~-0.18 ~ air destroy
-execute as @e[tag=OneShot,nbt={inBlockState:{id:"minecraft:mangrove_roots"}}] at @s run summon marker ~ ~ ~ {Tags:["OneShotDArRt"]}
-execute as @e[type=marker,tag=OneShotDArRt] at @s run kill @e[type=arrow,distance=0..0.2]
-execute as @e[type=marker,tag=OneShotDArRt] at @s run kill @e[type=spectral_arrow,distance=0..0.2]
-execute as @e[type=marker,tag=OneShotDArRt] at @s if block ~ ~-0.1 ~ mangrove_roots run setblock ~ ~-0.1 ~ air destroy
-execute as @e[type=marker,tag=OneShotDArRt] at @s if block ~ ~0.1 ~ mangrove_roots run setblock ~ ~0.1 ~ air destroy
-execute as @e[type=marker,tag=OneShotDArRt] at @s if block ~-0.1 ~ ~ mangrove_roots run setblock ~-0.1 ~ ~ air destroy
-execute as @e[type=marker,tag=OneShotDArRt] at @s if block ~0.1 ~ ~ mangrove_roots run setblock ~0.1 ~ ~ air destroy
-execute as @e[type=marker,tag=OneShotDArRt] at @s if block ~ ~ ~-0.1 mangrove_roots run setblock ~ ~ ~-0.1 air destroy
-execute as @e[type=marker,tag=OneShotDArRt] at @s if block ~ ~ ~0.1 mangrove_roots run setblock ~ ~ ~0.1 air destroy
-execute as @e[type=spectral_arrow,tag=OneShot,nbt={inBlockState:{id:"minecraft:mangrove_planks"}}] at @s run summon marker ~ ~ ~ {Tags:["OneShotDArPk"]}
-execute as @e[type=marker,tag=OneShotDArPk] at @s run kill @e[type=spectral_arrow,distance=0..0.2]
-execute as @e[type=marker,tag=OneShotDArPk] at @s if block ~ ~-0.1 ~ mangrove_planks run setblock ~ ~-0.1 ~ air destroy
-execute as @e[type=marker,tag=OneShotDArPk] at @s if block ~ ~0.1 ~ mangrove_planks run setblock ~ ~0.1 ~ air destroy
-execute as @e[type=marker,tag=OneShotDArPk] at @s if block ~-0.1 ~ ~ mangrove_planks run setblock ~-0.1 ~ ~ air destroy
-execute as @e[type=marker,tag=OneShotDArPk] at @s if block ~0.1 ~ ~ mangrove_planks run setblock ~0.1 ~ ~ air destroy
-execute as @e[type=marker,tag=OneShotDArPk] at @s if block ~ ~ ~-0.1 mangrove_planks run setblock ~ ~ ~-0.1 air destroy
-execute as @e[type=marker,tag=OneShotDArPk] at @s if block ~ ~ ~0.1 mangrove_planks run setblock ~ ~ ~0.1 air destroy
+# 满弓箭首 tick 可能已飞出脚下 3 格。只接管参赛者射出的普通箭和光灵箭。
+execute at @a[tag=OneShotGaming] as @e[type=#minecraft:arrows,tag=!OneShot,distance=..5] store success score @s rng1 on origin if entity @s[tag=OneShotGaming]
+execute at @a[tag=OneShotGaming] run tag @e[type=#minecraft:arrows,tag=!OneShot,distance=..5,scores={rng1=1}] add OneShot
+
+# 赛场对角线约 41 格。取一名参赛者作中心，每支箭只在首次落地时处理一次。
+execute at @a[tag=OneShotGaming,limit=1] as @e[type=#minecraft:arrows,tag=OneShot,tag=!OneShotLanded,distance=..48] at @s if data entity @s {inGround:1b} run function skyblock:mg/oneshot/impact
+
 execute as @a[tag=OneShotGaming,scores={DeathCountTemp=1..}] at @s run tag @s add OneShotLose
 execute if entity @a[tag=OneShotGaming,tag=OneShotLose] run tag @a[tag=OneShotGaming,tag=!OneShotLose] add OneShotWin
 execute as @r[tag=OneShotGaming] at @s unless entity @a[tag=OneShotGaming,distance=0.001..] run tag @s add OneShotWin

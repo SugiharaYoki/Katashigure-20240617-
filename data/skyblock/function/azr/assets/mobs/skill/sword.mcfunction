@@ -8,9 +8,9 @@ execute if score @s[scores={AzrielMobLevel=4..}] rng1 matches 2 run item replace
 execute if score @s[scores={AzrielMobLevel=5..}] rng1 matches 2 run item replace entity @s weapon.mainhand with iron_sword[attribute_modifiers=[{id:"azr:iron_sword_chain.attack_damage",type:"attack_damage",amount:7.5,operation:"add_value",slot:"mainhand"},{id:"azr:iron_sword_chain.attack_speed",type:"attack_speed",amount:-2.35,operation:"add_value",slot:"mainhand"}],custom_data={iron_sword_chain:1b},custom_model_data={floats:[100003.0]}]
 
 execute if score @s rng1 matches 2 run effect give @s weakness 13 0 true
-execute if score @s rng1 matches 200 run playsound minecraft:entity.evoker.cast_spell hostile @a ~ ~ ~ 1 1.3
-execute if score @s rng1 matches 200 run playsound minecraft:entity.vindicator.celebrate hostile @a ~ ~ ~ 1 1.0
-execute if score @s rng1 matches 200 run effect give @s slowness 3 0 false
-execute if score @s[scores={AzrielMobLevel=1..2}] rng1 matches 260 run effect give @s speed 30 0 true
-execute if score @s[scores={AzrielMobLevel=3..}] rng1 matches 260 run effect give @s speed 30 1 true
+execute if score @s rng1 matches 200 unless entity @s[tag=AzrielNPC_Divineforce] run playsound minecraft:entity.evoker.cast_spell hostile @a ~ ~ ~ 1 1.3
+execute if score @s rng1 matches 200 unless entity @s[tag=AzrielNPC_Divineforce] run playsound minecraft:entity.vindicator.celebrate hostile @a ~ ~ ~ 1 1.0
+execute if score @s rng1 matches 200 unless entity @s[tag=AzrielNPC_Divineforce] run effect give @s slowness 3 0 false
+execute if score @s rng1 matches 260 if entity @s[tag=!AzrielNPC_Divineforce,scores={AzrielMobLevel=1..2}] run effect give @s speed 30 0 true
+execute if score @s rng1 matches 260 if entity @s[tag=!AzrielNPC_Divineforce,scores={AzrielMobLevel=3..}] run effect give @s speed 30 1 true
 
