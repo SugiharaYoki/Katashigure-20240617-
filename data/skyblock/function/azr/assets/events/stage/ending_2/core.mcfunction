@@ -58,21 +58,42 @@ execute if score @s AzrEntityTimer matches 173 positioned -79837.87 39.26 -21.00
 execute if score @s AzrEntityTimer matches 173 positioned -79843 35 -12 run summon villager ~ ~ ~ {VillagerData:{type:"minecraft:jungle",profession:"leatherworker",level:4},CustomName:[{text:"休憩所管理员 华兹华斯"}],DeathLootTable:"skyblock:sea_money",attributes:[{id:"attack_damage",base:0.0},{id:"max_health",base:300},{id:"movement_speed",base:0.0},{id:"knockback_resistance",base:1.0},{id:"armor",base:50.0}],Health:300,PersistenceRequired:1b,Offers:{Recipes:[{buy:{id:emerald,count:1},sell:{id:emerald,count:1},rewardExp:0b,maxUses:1}]},Rotation:[180.0f,0.0f],Silent:false,Invulnerable:true}
 execute if score @s AzrEntityTimer matches 173 positioned -79868 40 -22 run summon villager ~ ~ ~ {VillagerData:{type:"minecraft:swamp",profession:"toolsmith",level:4},CustomName:[{text:"工匠 罗德尼"}],DeathLootTable:"skyblock:sea_money",attributes:[{id:"attack_damage",base:0.0},{id:"max_health",base:30},{id:"movement_speed",base:0.0},{id:"knockback_resistance",base:0.3},{id:"armor",base:50.0}],Health:30,PersistenceRequired:1b,Offers:{Recipes:[{buy:{id:emerald,count:1},sell:{id:emerald,count:1},rewardExp:0b,maxUses:1}]},Rotation:[0.0f,0.0f],Silent:false,Invulnerable:true}
 execute if score @s AzrEntityTimer matches 173 positioned -79796 39 -11 run summon villager ~ ~ ~ {PersistenceRequired:1b,Invulnerable:1b,DeathLootTable:"skyblock:null",Health:300.0f,CustomName:'默尔森',attributes:[{id:"max_health",base:300.0d},{id:"movement_speed",base:0.0d}],Rotation:[135.0f,0.0f],VillagerData:{type:snow,profession:"cartographer",level:5},Offers:{Recipes:[{buy:{id:emerald,count:1},sell:{id:emerald,count:1},rewardExp:0b,maxUses:1}]},NoAI:1b}
+execute if score @s AzrEntityTimer matches 173 positioned -79866 37 -13 run summon villager ~ ~ ~ {PersistenceRequired:1b,Invulnerable:1b,DeathLootTable:"skyblock:null",Health:500.0f,CustomName:'马林努斯',attributes:[{id:"max_health",base:500.0d},{id:"movement_speed",base:0.0d},{id:"armor",base:4.5d}],Rotation:[180.0f,0.0f],VillagerData:{type:jungle,profession:"weaponsmith",level:5},Offers:{Recipes:[{buy:{id:emerald,count:1},sell:{id:emerald,count:1},rewardExp:0b,maxUses:1}]}}
+execute positioned -79866 37 -13 run item replace entity @n[type=villager] armor.head from block -79999 12 61 container.0
 
+
+execute if score @s AzrEntityTimer matches 173 positioned -79858.27 50.50 -24.77 run function skyblock:azr/assets/mobs/skill/boss3_flauros/summon_ch6
 execute if score @s AzrEntityTimer matches 173 positioned -79792.51 40.00 -17.45 run function skyblock:azr/assets/mobs/unique/bird
 
 execute if score @s AzrEntityTimer matches 176 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"默尔森：",color:"green",bold:1b},{text:"\n“欢迎回来，爱理莎大人。神庭皆听候您的差遣。”",color:"white",bold: false}]
 
-
-
 execute if score @s AzrEntityTimer matches 185 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"剑士：",color:"green",bold:1b},{text:"\n“爱理莎大人，恭喜您。”",color:"white",bold: false}]
 execute if score @s AzrEntityTimer matches 200 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"弩手：",color:"green",bold:1b},{text:"\n“是爱理莎大人！”",color:"white",bold: false}]
+
+execute if score @s AzrEntityTimer matches 230 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“枯干的骸骨啊，行走的死尸啊，忠诚的仆从啊，尔等皆要听沙利叶的话。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 245 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“沙利叶必使生灵的魔力进入尔等躯体，你们即将重生。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 260 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“沙利叶必治好你们的筋，使你们长肉，又用皮遮蔽你们。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 275 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“生灵的气息啊，要从四方而来，吹在这些被杀的人身上。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 290 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“我于这神界往返而来；我见到人之亡魂的战斗。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 305 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“她愿为自己而活，而她已经走向了正确的道路。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 320 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“人类的惘魂，尔非从火中抽出来的一根柴。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 335 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“照亮着未来，希望从这之中诞生。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 350 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“生者不灭，亡者复活。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 365 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“亡者的复活意味着其将成为生者，它也不再会灭亡，结局将会改变。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 380 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“世间万物流转循环的规律如此，我们打破了它，但我们修复了它。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 395 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“烧却生命树的不会是地狱的烈火——它本就濒临凋亡，我等的未来是那不会被燃尽的柴火，我无需将其熄灭。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 410 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“沙利叶为我们带来了我们期盼的审判。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 425 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“漆黑的深渊，你是如此崇高。在这王座之上，我依然渺小。”",color:"white",bold: false}]
+execute if score @s AzrEntityTimer matches 440 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"权之殊能：",color:"green",bold:1b},{text:"\n“爱理莎——她会拯救所有渺小的存在。她会替神宽恕我们的罪。”",color:"white",bold: false}]
+
+
+
 
 execute if score @s AzrEntityTimer matches 220 run scoreboard players set @s AzrEntityTimer 219
 execute if score @s AzrEntityTimer matches ..230 positioned -79828.97 39.00 -13.96 if entity @a[tag=azrPlayer,distance=..3] run scoreboard players set @s AzrEntityTimer 251
 
 
-execute if score @s AzrEntityTimer matches 1176 as @a[tag=azrPlayer] at @s run tp @s -79717 46 -2394 facing -79717 46 -2393
+execute if score @s AzrEntityTimer matches 450 as @a[tag=azrPlayer] at @s run tp @s -79717 46 -2394 facing -79717 46 -2393
 
 
 execute if score @s AzrEntityTimer matches 1176 run kill @n[tag=AzrielNPC_rowen,type=mannequin]
