@@ -59,6 +59,8 @@ execute if score @s AzrEntityTimer matches 173 positioned -79843 35 -12 run summ
 execute if score @s AzrEntityTimer matches 173 positioned -79868 40 -22 run summon villager ~ ~ ~ {VillagerData:{type:"minecraft:swamp",profession:"toolsmith",level:4},CustomName:[{text:"工匠 罗德尼"}],DeathLootTable:"skyblock:sea_money",attributes:[{id:"attack_damage",base:0.0},{id:"max_health",base:30},{id:"movement_speed",base:0.0},{id:"knockback_resistance",base:0.3},{id:"armor",base:50.0}],Health:30,PersistenceRequired:1b,Offers:{Recipes:[{buy:{id:emerald,count:1},sell:{id:emerald,count:1},rewardExp:0b,maxUses:1}]},Rotation:[0.0f,0.0f],Silent:false,Invulnerable:true}
 execute if score @s AzrEntityTimer matches 173 positioned -79796 39 -11 run summon villager ~ ~ ~ {PersistenceRequired:1b,Invulnerable:1b,DeathLootTable:"skyblock:null",Health:300.0f,CustomName:'默尔森',attributes:[{id:"max_health",base:300.0d},{id:"movement_speed",base:0.0d}],Rotation:[135.0f,0.0f],VillagerData:{type:snow,profession:"cartographer",level:5},Offers:{Recipes:[{buy:{id:emerald,count:1},sell:{id:emerald,count:1},rewardExp:0b,maxUses:1}]},NoAI:1b}
 
+execute if score @s AzrEntityTimer matches 173 positioned -79792.51 40.00 -17.45 run function skyblock:azr/assets/mobs/unique/bird
+
 execute if score @s AzrEntityTimer matches 176 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"默尔森：",color:"green",bold:1b},{text:"\n“欢迎回来，爱理莎大人。神庭皆听候您的差遣。”",color:"white",bold: false}]
 
 
