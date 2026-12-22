@@ -131,7 +131,7 @@ execute if score @s AzrEntityTimer matches 1333 run tellraw @a[tag=azrShowDialog
 execute if score @s AzrEntityTimer matches 1346 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold:false,text:"\n“之后有时间的话，我和你一起去登门道谢吧。”",color:"white"}]
 execute if score @s AzrEntityTimer matches 1360 run tellraw @a[tag=azrShowDialog] [{text:"你：",color:"aqua",bold:1b},{bold:false,text:"\n“嘿，罗温。你瞧瞧，我其实还是挺幸运的嘛。”",color:"white"}]
 execute if score @s AzrEntityTimer matches 1360 as @a[tag=azrShowDialog] at @s run playsound minecraft:replica music @s ~ ~ ~ 0.7
-execute if score @s AzrEntityTimer matches 1362 run scoreboard players set @s AzrEntityTimer 500
+execute if score @s AzrEntityTimer matches 1362 run scoreboard players set @s AzrEntityTimer 1500
 execute if score @s AzrEntityTimer matches 1362.. as @p[tag=azrPlayer] at @s positioned ~ ~5 ~ run particle cherry_leaves ~ ~ ~ 5 1 5 0 5
 
 execute if score @s AzrEntityTimer matches 1601 run tellraw @a[tag=azrShowDialog] [{text:"- 配乐列表 -",color:"white",bold:1b}]
