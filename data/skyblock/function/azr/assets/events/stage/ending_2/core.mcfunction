@@ -31,17 +31,37 @@ execute if score @s AzrEntityTimer matches 162 as @a[tag=azrShowDialog] at @s ru
 execute if score @s AzrEntityTimer matches 176 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"牵记的男声：",color:"green",bold:1b},{text:"\n“没有关系，爱理莎比你想的要更强大。我相信她，以后一定能做成大事。”",color:"white",bold: false}]
 
 execute if score @s AzrEntityTimer matches 176 run function skyblock:azr/lifecycle/endgame/reset_map_ch6_undo
+execute if score @s AzrEntityTimer matches 176 run fill -79830 39 -14 -79830 41 -15 air
+execute if score @s AzrEntityTimer matches 176 run fill -79771 32 -14 -79771 36 -12 minecraft:purple_stained_glass
 
 execute if score @s AzrEntityTimer matches 166 run effect give @a[tag=azrPlayer] darkness 8 0 true
 
 execute if score @s AzrEntityTimer matches 176 as @a[tag=azrPlayer] at @s run tp @s -79798.01 39.00 -14.01 facing -79800.01 39.00 -14.01
 
 execute if score @s AzrEntityTimer matches 173..1000 positioned -79813.98 39.00 -11.05 as @e[type=#illager,distance=..80] at @s run tp @s ~ ~ ~ facing entity @p[tag=azrPlayer,distance=..16]
+execute if score @s AzrEntityTimer matches 173..1000 positioned -79813.98 39.00 -11.05 as @e[type=villager,distance=..80] at @s run tp @s ~ ~ ~ facing entity @p[tag=azrPlayer,distance=..26]
 execute if score @s AzrEntityTimer matches 173..1000 positioned -79813.98 39.00 -11.05 as @e[type=#illager,distance=..80] at @s run effect give @s slowness infinite 99 true
 execute if score @s AzrEntityTimer matches 173 positioned -79813.98 39.00 -11.05 run function skyblock:azr/assets/mobs/sword_friendly
 execute if score @s AzrEntityTimer matches 173 positioned -79817.96 39.00 -16.60 run function skyblock:azr/assets/mobs/sword_friendly
 execute if score @s AzrEntityTimer matches 173 positioned -79822.13 39.00 -11.72 run function skyblock:azr/assets/mobs/pillager_friendly
 execute if score @s AzrEntityTimer matches 173 positioned -79827.94 39.00 -17.29 run function skyblock:azr/assets/mobs/sword_friendly
+
+execute if score @s AzrEntityTimer matches 173 positioned -79851 35 -16 run function skyblock:azr/assets/mobs/sword_friendly
+execute if score @s AzrEntityTimer matches 173 positioned -79851 35 -13 run function skyblock:azr/assets/mobs/sword_friendly
+execute if score @s AzrEntityTimer matches 173 positioned -79854 35 -16 run function skyblock:azr/assets/mobs/sword_friendly
+execute if score @s AzrEntityTimer matches 173 positioned -79854 35 -13 run function skyblock:azr/assets/mobs/sword_friendly
+execute if score @s AzrEntityTimer matches 173 positioned -79857 35 -16 run function skyblock:azr/assets/mobs/sword_friendly
+execute if score @s AzrEntityTimer matches 173 positioned -79857 35 -13 run function skyblock:azr/assets/mobs/sword_friendly
+
+execute if score @s AzrEntityTimer matches 173 positioned -79849.75 38.50 -6.69 run function skyblock:azr/assets/mobs/healer_friendly
+execute if score @s AzrEntityTimer matches 173 positioned -79837.87 39.26 -21.00 run function skyblock:azr/assets/mobs/healer_friendly
+execute if score @s AzrEntityTimer matches 173 positioned -79843 35 -12 run summon villager ~ ~ ~ {VillagerData:{type:"minecraft:jungle",profession:"leatherworker",level:4},CustomName:[{text:"休憩所管理员 华兹华斯"}],DeathLootTable:"skyblock:sea_money",attributes:[{id:"attack_damage",base:0.0},{id:"max_health",base:300},{id:"movement_speed",base:0.0},{id:"knockback_resistance",base:1.0},{id:"armor",base:50.0}],Health:300,PersistenceRequired:1b,Offers:{Recipes:[{buy:{id:emerald,count:1},sell:{id:emerald,count:1},rewardExp:0b,maxUses:1}]},Rotation:[180.0f,0.0f],Silent:false,Invulnerable:true}
+execute if score @s AzrEntityTimer matches 173 positioned -79868 40 -22 run summon villager ~ ~ ~ {VillagerData:{type:"minecraft:swamp",profession:"toolsmith",level:4},CustomName:[{text:"工匠 罗德尼"}],DeathLootTable:"skyblock:sea_money",attributes:[{id:"attack_damage",base:0.0},{id:"max_health",base:30},{id:"movement_speed",base:0.0},{id:"knockback_resistance",base:0.3},{id:"armor",base:50.0}],Health:30,PersistenceRequired:1b,Offers:{Recipes:[{buy:{id:emerald,count:1},sell:{id:emerald,count:1},rewardExp:0b,maxUses:1}]},Rotation:[0.0f,0.0f],Silent:false,Invulnerable:true}
+execute if score @s AzrEntityTimer matches 173 positioned -79796 39 -11 run summon villager ~ ~ ~ {PersistenceRequired:1b,Invulnerable:1b,DeathLootTable:"skyblock:null",Health:300.0f,CustomName:'默尔森',attributes:[{id:"max_health",base:300.0d},{id:"movement_speed",base:0.0d}],Rotation:[135.0f,0.0f],VillagerData:{type:snow,profession:"cartographer",level:5},Offers:{Recipes:[{buy:{id:emerald,count:1},sell:{id:emerald,count:1},rewardExp:0b,maxUses:1}]},NoAI:1b}
+
+execute if score @s AzrEntityTimer matches 176 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"默尔森：",color:"green",bold:1b},{text:"\n“欢迎回来，爱理莎大人。神庭皆听候您的差遣。”",color:"white",bold: false}]
+
+
 
 execute if score @s AzrEntityTimer matches 185 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"剑士：",color:"green",bold:1b},{text:"\n“爱理莎大人，恭喜您。”",color:"white",bold: false}]
 execute if score @s AzrEntityTimer matches 200 as @a[tag=azrShowDialog] at @s run tellraw @s [{text:"弩手：",color:"green",bold:1b},{text:"\n“是爱理莎大人！”",color:"white",bold: false}]

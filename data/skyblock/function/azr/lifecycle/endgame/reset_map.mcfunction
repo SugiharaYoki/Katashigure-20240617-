@@ -1183,6 +1183,10 @@ setblock -79551 23 -22 air
 setblock -79580 23 -22 air
 setblock -79551 23 7 air
 
+#生之命结局动画
+fill -79771 32 -14 -79771 36 -12 air
+
+
 
 #冬仓入口
 setblock -79974 46 -133 minecraft:decorated_pot{sherds:{back:"explorer_pottery_sherd",left:"explorer_pottery_sherd",right:"explorer_pottery_sherd",front:"explorer_pottery_sherd"},item:{count: 1, id:"minecraft:coal"}}
