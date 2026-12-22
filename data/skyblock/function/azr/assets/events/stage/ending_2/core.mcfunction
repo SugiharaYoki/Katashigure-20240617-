@@ -54,6 +54,11 @@ execute if score @s AzrEntityTimer matches 173 positioned -79854 35 -13 run func
 execute if score @s AzrEntityTimer matches 173 positioned -79857 35 -16 run function skyblock:azr/assets/mobs/sword_friendly
 execute if score @s AzrEntityTimer matches 173 positioned -79857 35 -13 run function skyblock:azr/assets/mobs/sword_friendly
 
+execute if score @s AzrEntityTimer matches 173 positioned -79870.14 40.00 -15.85 run function skyblock:azr/assets/mobs/pillager_friendly
+execute if score @s AzrEntityTimer matches 173 positioned -79864 38 -6 run function skyblock:azr/assets/mobs/pillager_friendly
+execute if score @s AzrEntityTimer matches 173 positioned -79833 39 -18 run function skyblock:azr/assets/mobs/pillager_friendly
+
+
 execute if score @s AzrEntityTimer matches 173 positioned -79849.75 38.50 -6.69 run function skyblock:azr/assets/mobs/healer_friendly
 execute if score @s AzrEntityTimer matches 173 positioned -79837.87 39.26 -21.00 run function skyblock:azr/assets/mobs/healer_friendly
 execute if score @s AzrEntityTimer matches 173 positioned -79843 35 -12 run summon villager ~ ~ ~ {VillagerData:{type:"minecraft:jungle",profession:"leatherworker",level:4},CustomName:[{text:"休憩所管理员 华兹华斯"}],DeathLootTable:"skyblock:sea_money",attributes:[{id:"attack_damage",base:0.0},{id:"max_health",base:300},{id:"movement_speed",base:0.0},{id:"knockback_resistance",base:1.0},{id:"armor",base:50.0}],Health:300,PersistenceRequired:1b,Offers:{Recipes:[{buy:{id:emerald,count:1},sell:{id:emerald,count:1},rewardExp:0b,maxUses:1}]},Rotation:[180.0f,0.0f],Silent:false,Invulnerable:true}
