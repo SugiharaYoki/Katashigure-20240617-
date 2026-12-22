@@ -100,6 +100,7 @@ execute if score @s AzrEntityTimer matches 220 run scoreboard players set @s Azr
 execute if score @s AzrEntityTimer matches ..230 positioned -79828.97 39.00 -13.96 if entity @a[tag=azrPlayer,distance=..3] run scoreboard players set @s AzrEntityTimer 251
 
 
+execute if score @s AzrEntityTimer matches 440 as @a[tag=azrPlayer] at @s run effect give @s blindness 7 0 true
 execute if score @s AzrEntityTimer matches 450 as @a[tag=azrPlayer] at @s run tp @s -79717 46 -2394 facing -79717 46 -2393
 
 
