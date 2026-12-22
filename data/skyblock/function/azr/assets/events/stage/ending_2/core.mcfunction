@@ -36,6 +36,7 @@ execute if score @s AzrEntityTimer matches 166 run effect give @a[tag=azrPlayer]
 
 execute if score @s AzrEntityTimer matches 176 as @a[tag=azrPlayer] at @s run tp @s -79798.01 39.00 -14.01 facing -79800.01 39.00 -14.01
 
+execute if score @s AzrEntityTimer matches 173 positioned -79813.98 39.00 -11.05 as @e[type=#illager,distance=..80] at @s run tp @s ~ ~ ~ facing entity @p[tag=azrPlayer,distance=..16]
 execute if score @s AzrEntityTimer matches 173 positioned -79813.98 39.00 -11.05 run function skyblock:azr/assets/mobs/sword_friendly
 execute if score @s AzrEntityTimer matches 173 positioned -79817.96 39.00 -16.60 run function skyblock:azr/assets/mobs/sword_friendly
 execute if score @s AzrEntityTimer matches 173 positioned -79822.13 39.00 -11.72 run function skyblock:azr/assets/mobs/pillager_friendly
