@@ -40,6 +40,7 @@ execute if score @s AzrEntityTimer matches 176 as @a[tag=azrPlayer] at @s run tp
 
 execute if score @s AzrEntityTimer matches 173..1000 positioned -79813.98 39.00 -11.05 as @e[type=#illager,distance=..80] at @s run tp @s ~ ~ ~ facing entity @p[tag=azrPlayer,distance=..16]
 execute if score @s AzrEntityTimer matches 173..1000 positioned -79813.98 39.00 -11.05 as @e[type=villager,distance=..80] at @s run tp @s ~ ~ ~ facing entity @p[tag=azrPlayer,distance=..26]
+execute if score @s AzrEntityTimer matches 173..1000 positioned -79813.98 39.00 -11.05 as @e[type=mannequin,distance=..180] at @s run tp @s ~ ~ ~ facing entity @p[tag=azrPlayer,distance=..46]
 execute if score @s AzrEntityTimer matches 173..1000 positioned -79813.98 39.00 -11.05 as @e[type=#illager,distance=..80] at @s run effect give @s slowness infinite 99 true
 execute if score @s AzrEntityTimer matches 173 positioned -79813.98 39.00 -11.05 run function skyblock:azr/assets/mobs/sword_friendly
 execute if score @s AzrEntityTimer matches 173 positioned -79817.96 39.00 -16.60 run function skyblock:azr/assets/mobs/sword_friendly
@@ -62,6 +63,7 @@ execute if score @s AzrEntityTimer matches 173 positioned -79866 37 -13 run summ
 execute positioned -79866 37 -13 run item replace entity @n[type=villager] armor.head from block -79999 12 61 container.0
 
 
+execute if score @s AzrEntityTimer matches 173 positioned -79826.46 64.50 -0.47 run function skyblock:azr/assets/mobs/skill/boss6_malpas/summon
 execute if score @s AzrEntityTimer matches 173 positioned -79858.27 50.50 -24.77 run function skyblock:azr/assets/mobs/skill/boss3_flauros/summon_ch6
 execute if score @s AzrEntityTimer matches 173 positioned -79792.51 40.00 -17.45 run function skyblock:azr/assets/mobs/unique/bird
 
