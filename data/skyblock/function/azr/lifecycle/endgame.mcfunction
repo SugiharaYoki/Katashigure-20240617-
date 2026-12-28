@@ -18,6 +18,8 @@ scoreboard players reset $azrInitialWeaponGiven
 scoreboard players reset $azrInitialPieGiven
 scoreboard players reset $azrInitialIngredientGiven
 
+scoreboard players set AzrDeath constant 0
+
 execute as @e[tag=AzrielMarker_encounter,tag=AzrielMarker_encounter_forceloaded] at @s run forceload remove ~ ~
 
 scoreboard players set #moss_count rng1 0
