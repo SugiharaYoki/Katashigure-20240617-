@@ -15,6 +15,7 @@ execute if score @s rng1 matches 28 run tellraw @a[tag=azrShowDialog] [{text:"é»
 
 execute if score @s rng1 matches ..500 if entity @a[tag=azrPlayer,x=-79782,y=19,z=-205,dx=10,dy=8,dz=10] run scoreboard players set @s rng1 501
 
+execute if score @s rng1 matches 502 run forceload add -79853 -264
 execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/hoglin
 execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/hoglin_small
 execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/hoglin_small
@@ -27,6 +28,7 @@ execute if score @s rng1 matches 502 positioned -79831 48 -245 run function skyb
 execute if score @s rng1 matches 502 positioned -79831 48 -245 run function skyblock:azr/assets/mobs/magma_cube_mini
 execute if score @s rng1 matches 502 positioned -79831 48 -245 run function skyblock:azr/assets/mobs/magma_cube_mini
 execute if score @s rng1 matches 502 positioned -79853 50 -264 run function skyblock:azr/assets/mobs/creeper
+execute if score @s rng1 matches 502 run forceload remove -79853 -264
 
 execute if score @s rng1 matches 502 run scoreboard players set stage Azr_system 301
 
