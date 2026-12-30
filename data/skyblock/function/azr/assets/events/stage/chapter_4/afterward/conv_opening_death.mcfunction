@@ -23,6 +23,11 @@ execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyb
 execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/magma_cube_mini
 execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/magma_cube_mini
 execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/magma_cube_mini
+execute if score @s rng1 matches 502 positioned -79831 48 -245 run function skyblock:azr/assets/mobs/magma_cube_mini
+execute if score @s rng1 matches 502 positioned -79831 48 -245 run function skyblock:azr/assets/mobs/magma_cube_mini
+execute if score @s rng1 matches 502 positioned -79831 48 -245 run function skyblock:azr/assets/mobs/magma_cube_mini
+
+
 execute if score @s rng1 matches 502 run scoreboard players set stage Azr_system 301
 
 
