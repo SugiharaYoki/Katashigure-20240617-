@@ -13,8 +13,16 @@ execute if score @s rng1 matches 15 run tellraw @a[tag=azrShowDialog] [{text:"�
 execute if score @s rng1 matches 28 at @n[tag=AzrielNPC_mersenne] run playsound minecraft:entity.villager.ambient master @a ~ ~ ~ 2 0.812
 execute if score @s rng1 matches 28 run tellraw @a[tag=azrShowDialog] [{text:"默尔森：",color:"green",bold:1b},{bold: false,text:"\n“爱理莎小姐可以顺着魔力潮汐往上先行。现在车间博物馆还是个隐患，我和马林努斯想要将这里封印起来。”",color:"white"}]
 
-execute if score @s rng1 matches ..29 if entity @a[tag=azrPlayer,x=-79782,y=19,z=-205,dx=10,dy=8,dz=10] run scoreboard players set @s rng1 501
+execute if score @s rng1 matches ..500 if entity @a[tag=azrPlayer,x=-79782,y=19,z=-205,dx=10,dy=8,dz=10] run scoreboard players set @s rng1 501
 
+execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/hoglin
+execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/hoglin_small
+execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/hoglin_small
+execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/hoglin_small
+execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/magma_cube_mini
+execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/magma_cube_mini
+execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/magma_cube_mini
+execute if score @s rng1 matches 502 positioned -79821 41 -224 run function skyblock:azr/assets/mobs/magma_cube_mini
 execute if score @s rng1 matches 502 run scoreboard players set stage Azr_system 301
 
 
